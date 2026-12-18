@@ -11,8 +11,26 @@ preferWorkspacePackages: true
 minimumReleaseAge: 4320 # 3 days
 minimumReleaseAgeExclude:
   - '@eloqnt/*' # own packages, so fixes across both repos don't wait
+  # ecosystem-ci smoke test: preview build and freshly pinned toolchain packages
+  - 'vite-plus'
+  - '@voidzero-dev/*'
+  - '@oxc-project/*'
+  - 'oxfmt'
+  - '@oxfmt/*'
+  - 'oxlint'
+  - '@oxlint/*'
+  - 'tsrs'
+  - '@tsrs/*'
+  - 'vitest'
+  - '@vitest/*'
+  - 'yuku'
+  - '@yuku-toolchain/*'
 minimumReleaseAgeExcludePrune: true
 trustPolicy: no-downgrade
+trustPolicyExclude:
+  # ecosystem-ci smoke test: preview builds have no provenance
+  - vite-plus
+  - '@voidzero-dev/*'
 trustPolicyIgnoreAfter: 525600 # 1 year: older backports (e.g. semver@5.7.2) often have less provenance than releases before them
 
 patchedDependencies:
