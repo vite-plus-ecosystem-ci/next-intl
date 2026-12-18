@@ -151,7 +151,7 @@
     "react-dom": "^19.3.1",
     "size-limit": "^11.2.0",
     "tools": "workspace:^",
-    "vite-plus": "^1.9.0"
+    "vite-plus": "catalog:"
   },
   "peerDependencies": {
     "@types/react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",

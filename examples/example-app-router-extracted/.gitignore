@@ -6,3 +6,4 @@ tsconfig.tsbuildinfo
 /playwright-report/
 /playwright/.cache/
 next-env.d.ts
+.vitest/
