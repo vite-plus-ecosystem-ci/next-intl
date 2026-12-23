@@ -22,7 +22,8 @@ catalog:
   react-dom: ^19.3.1
   size-limit: ^11.2.0
   typescript: ^7.0.2
-  vite-plus: ^1.9.0
+  vite-plus: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
 
 linkWorkspacePackages: true
 preferWorkspacePackages: true
@@ -61,3 +62,10 @@ allowBuilds:
   core-js-pure: false
   esbuild: true
   sharp: true
+overrides:
+  vite@*: 'catalog:'
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: '*'
